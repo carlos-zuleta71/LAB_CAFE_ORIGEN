@@ -1,0 +1,214 @@
+/* Estilos generales de LAB CAFÉ ORIGEN */
+
+body {
+    background-color: #F5F0E8;
+    color: #3E2723;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #3E2723;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Título principal */
+
+h1 {
+    font-size: 36px;
+}
+/* Menú de navegación */
+
+nav {
+    background-color: #556B2F;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    background-color: #3E2723;
+    border-radius: 5px;
+}
+
+/* Página activa del menú */
+
+nav a.activo {
+    background-color: #3E2723;
+    border-radius: 5px;
+}
+/* Estilos generales de las secciones */
+
+section {
+    padding: 40px 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+/* Primera sección: presentación */
+
+#presentacion {
+    background-color: #FFFFFF;
+    border-left: 6px solid #556B2F;
+}
+
+/* Segunda sección: experiencias */
+
+#experiencias {
+    background-color: #E8E1D5;
+    border-left: 6px solid #3E2723;
+}
+
+/* Tercera sección: origen colombiano */
+
+#origen {
+    background-color: #FFFFFF;
+    border-left: 6px solid #556B2F;
+}
+
+/* Títulos de las secciones */
+
+section h2 {
+    color: #3E2723;
+    font-size: 28px;
+}
+
+/* Párrafos de las secciones */
+
+section p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+/* Redes sociales del pie de página */
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.redes-sociales a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.redes-sociales a:hover {
+    background-color: #3E2723;
+}
+
+/* Enlaces generales del pie de página */
+
+footer a {
+    color: white;
+}
+
+footer a:hover {
+    color: #E8E1D5;
+}
+/* Estilo principal del pie de página */
+
+footer {
+    background-color: #556B2F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Imágenes de la galería de experiencias */
+.galeria .tarjeta img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+* Cuadrícula de experiencias */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Título y presentación de la galería */
+.galeria > h2,
+.galeria > p {
+    grid-column: 1 / -1;
+}
+/* Distribución de las tarjetas */
+.galeria > .tarjeta {
+    grid-column: auto;
+}
+/* Cuadrícula de tarjetas de experiencias */
+.cuadricula {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+/* Organización del formulario de presupuestos */
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+/* Estilo de los campos del formulario */
+.formulario input:not([type="checkbox"]),
+.formulario textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+/* Botón del formulario de presupuestos */
+.formulario button {
+    background-color: #556B2F;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+/* Efecto al pasar el ratón */
+.formulario button:hover {
+    background-color: #3E2C25;
+}
+/* Mapa de ubicación de LAB CAFÉ ORIGEN */
+.contacto img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    margin-top: 20px;
+}

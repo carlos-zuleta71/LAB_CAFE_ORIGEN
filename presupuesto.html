@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Presupuestos | LAB CAFÉ ORIGEN</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>LAB CAFÉ ORIGEN</h1>
+        <p>Laboratorio de Café de Especialidad y Experiencias Sensoriales</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Experiencias</a></li>
+            <li><a href="presupuesto.html" class="activo">Presupuestos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- Sección de solicitud de presupuestos -->
+    <main>
+        <section class="formulario">
+            <h2>Solicita información</h2>
+
+            <p>
+                Cuéntanos qué experiencia de café te interesa
+                y te ayudaremos a encontrar la mejor opción.
+            </p>
+            <!-- Formulario de solicitud de información -->
+            <form action="#" method="get">
+
+                <!-- Campo: Nombre -->
+                <label for="nombre">Nombre:</label>
+
+                <input type="text" id="nombre" name="nombre" required>
+                <!-- Campo: Correo electrónico -->
+                <label for="email">Correo electrónico:</label>
+
+                <input type="email" id="email" name="email" required>
+
+                <!-- Campo: Teléfono -->
+                <label for="telefono">Teléfono:</label>
+
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}"
+                    title="Introduce un teléfono de 9 dígitos" required>
+                <!-- Campo: Solicitud de información -->
+                <label for="mensaje">Solicita más información:</label>
+
+                <textarea id="mensaje" name="mensaje" rows="5" cols="40" required>
+        </textarea>
+                <!-- Aceptación de la política de privacidad -->
+                <label for="privacidad">
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+
+                    He leído y acepto la Política de privacidad.
+                </label>
+                <!-- Botón de envío del formulario -->
+                <button type="submit">
+                    Enviar solicitud
+                </button>
+            </form>
+
+        </section>
+    </main>
+    <footer>
+
+        <h3>LAB CAFÉ ORIGEN</h3>
+
+        <p>Laboratorio de Café de Especialidad y Experiencias Sensoriales</p>
+
+        <p>Ubicación prevista: Palma de Mallorca, España</p>
+
+        <p>
+            <a href="contacto.html">Contacto</a>
+        </p>
+
+        <p>
+            <a href="aviso-legal.html">Aviso legal</a>
+        </p>
+        <!-- Redes sociales -->
+        <div class="redes-sociales">
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+
+                <img src="images/instagram.svg" alt="Instagram" width="32" height="32">
+
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+
+                <img src="images/facebook.svg" alt="Facebook" width="32" height="32">
+
+            </a>
+
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+
+                <img src="images/youtube.svg" alt="YouTube" width="32" height="32">
+
+            </a>
+
+        </div>
+        <p>&copy; 2026 LAB CAFÉ ORIGEN</p>
+
+    </footer>
+</body>
+
+</html>
